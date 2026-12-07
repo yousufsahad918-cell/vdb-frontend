@@ -274,7 +274,7 @@ export default function ProductPage({ params }: Props) {
 
         {/* ── FEATURES ── */}
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 20 }}>
-          {(product.features ?? []).map(f => (
+          {(product.features ?? []).map((f: any) => (
             <span key={f} style={{
               background: "var(--bg-3)", border: "1px solid var(--border)",
               borderRadius: 8, padding: "6px 12px",
