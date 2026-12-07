@@ -65,7 +65,9 @@ export const products: Product[] = [
     badge: "PREMIUM DUAL FLAVOUR",
     gradient: "linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%)",
     image: "/img-compressed/iget-move-50k.webp",
-    flavours: ["Mr Blue", "Blueberry", "Mango Ice", "Mixed Berries"],
+    flavours: [
+      { name: "Mr Blue", color: "#6b7280" }, { name: "Blueberry", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Mixed Berries", color: "#6b7280" }
+    ],
     brand: "IGET",
     category: "Vape",
     subCategory: "Disposable",
@@ -86,7 +88,9 @@ export const products: Product[] = [
     badge: "BEGINNER FRIENDLY",
     gradient: "linear-gradient(135deg, #a855f7 0%, #ec4899 100%)",
     image: "/img-compressed/crown-bar-50k.jpg",
-    flavours: ["Black Ice", "Strawberry Kiwi", "Cool Mint", "Peach Ice"],
+    flavours: [
+      { name: "Black Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Cool Mint", color: "#6b7280" }, { name: "Peach Ice", color: "#6b7280" }
+    ],
     brand: "Crown Bar",
     category: "Vape",
     subCategory: "Disposable",
@@ -110,7 +114,9 @@ export const products: Product[] = [
     badge: "FAST SELLING",
     gradient: "linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%)",
     image: "/img-compressed/raya-d1.jpg",
-    flavours: ["Watermelon Ice", "Strawberry Kiwi", "Blueberry Ice", "Mango Peach", "Passion Fruit", "Lychee Ice", "Mixed Berries"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Peach", color: "#6b7280" }, { name: "Passion Fruit", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }, { name: "Mixed Berries", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -132,7 +138,9 @@ export const products: Product[] = [
     nicotine: "50mg",
     image: "/img-compressed/iget-goz-b40000.jpg",
     inStock: true,
-    flavours: ["Watermelon Ice", "Blueberry Ice", "Mango Ice", "Strawberry Ice"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }
+    ],
     description: "40,000 puffs, dual mesh coil, adjustable airflow, Type-C fast charging.",
     longDescription: "The IGET GOZ B40000 delivers 40,000 puffs with dual mesh coil, adjustable airflow, real-time battery display and Type-C fast charging.",
     badge: "40K PUFFS",
@@ -152,7 +160,9 @@ export const products: Product[] = [
     nicotine: "30mg",
     image: "/img-compressed/marbo-25000.jpg",
     inStock: true,
-    flavours: ["Watermelon Ice", "Blueberry Ice", "Mango Ice", "Strawberry Ice"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }
+    ],
     description: "25,000 puffs, smart screen display, 20ml capacity, 600mAh battery.",
     longDescription: "The Marbo 25000 delivers 25,000 puffs with smart screen showing battery and e-liquid levels. 600mAh rechargeable battery.",
     badge: "NEW",
@@ -176,7 +186,9 @@ export const products: Product[] = [
     badge: "FAST SELLING",
     gradient: "linear-gradient(135deg, #10b981 0%, #06b6d4 100%)",
     image: "/img-compressed/bc10000-v2.png",
-    flavours: ["Blueberry Mint", "Watermelon Ice", "Strawberry Mango", "Kiwi Passion Fruit", "Peach Mango", "Grape Ice", "Cool Mint", "Lychee Watermelon"],
+    flavours: [
+      { name: "Blueberry Mint", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Strawberry Mango", color: "#6b7280" }, { name: "Kiwi Passion Fruit", color: "#6b7280" }, { name: "Peach Mango", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Cool Mint", color: "#6b7280" }, { name: "Lychee Watermelon", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -199,7 +211,9 @@ export const products: Product[] = [
     badge: "NEW ARRIVAL",
     gradient: "linear-gradient(135deg, #f59e0b 0%, #78350f 100%)",
     image: "/img-compressed/raya-sobo.png",
-    flavours: ["Watermelon Ice", "Mango Ice", "Blueberry Ice", "Strawberry Kiwi", "Grape Ice", "Lychee Ice", "Peach Mango"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }, { name: "Peach Mango", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -222,7 +236,9 @@ export const products: Product[] = [
     badge: "FAST SELLING",
     gradient: "linear-gradient(135deg, #f59e0b 0%, #ef4444 100%)",
     image: "/img-compressed/d3-pro.jpg",
-    flavours: ["Blackcurrant Ice", "Watermelon Ice", "Blueberry Ice", "Mango Ice", "Strawberry Banana", "Grape Honeydew", "Cool Mint"],
+    flavours: [
+      { name: "Blackcurrant Ice", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Banana", color: "#6b7280" }, { name: "Grape Honeydew", color: "#6b7280" }, { name: "Cool Mint", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -244,7 +260,9 @@ export const products: Product[] = [
     nicotine: "50mg",
     image: "/img-compressed/rayya-pryme.jpg",
     inStock: true,
-    flavours: ["Grape", "Blueberry Ice", "Mango Ice", "Strawberry Ice", "Watermelon Ice", "Lychee"],
+    flavours: [
+      { name: "Grape", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Lychee", color: "#6b7280" }
+    ],
     description: "Rayya Pryme rechargeable disposable vape with 3000 puffs and mesh coil technology.",
     longDescription: "The Rayya Pryme is a rechargeable disposable vape featuring mesh coil technology for superior flavour. 3000 puffs with consistent performance from first to last.",
     badge: "NEW",
@@ -264,7 +282,9 @@ export const products: Product[] = [
     nicotine: "50mg",
     image: "/img-compressed/tesiyi-ak-50k.jpg",
     inStock: true,
-    flavours: ["Watermelon Ice", "Mango Ice", "Blueberry Ice", "Strawberry Ice", "Lychee Ice", "Grape Ice"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }
+    ],
     description: "Tesiyi AK 50K disposable vape with 50,000 puffs and Type-C charging.",
     longDescription: "The Tesiyi AK 50K delivers 50,000 puffs — one of the highest puff count devices available in Bangalore. Consistent flavour from first to last puff.",
     badge: "50K PUFFS",
@@ -284,7 +304,9 @@ export const products: Product[] = [
     nicotine: "50mg",
     image: "/img-compressed/vpok-cool-bar.jpg",
     inStock: true,
-    flavours: ["Cool Mint", "Watermelon Ice", "Mango Ice", "Blueberry Ice", "Strawberry Ice", "Lychee Ice"],
+    flavours: [
+      { name: "Cool Mint", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }
+    ],
     description: "VpoK Cool Bar rechargeable disposable vape with 20,000 puffs.",
     longDescription: "The VpoK Cool Bar delivers 20,000 puffs with a refreshing cool flavour profile and Type-C fast charging.",
     badge: "20K PUFFS",
@@ -304,7 +326,9 @@ export const products: Product[] = [
     nicotine: "50mg",
     image: "/img-compressed/funky-republic-fi3000.jpg",
     inStock: true,
-    flavours: ["Apple Watermelon", "Blueberry Ice", "Mango Ice", "Strawberry Banana", "Watermelon Ice", "Lychee Ice"],
+    flavours: [
+      { name: "Apple Watermelon", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Banana", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }
+    ],
     description: "Funky Republic Fi3000 disposable vape with 3000 puffs and adjustable airflow.",
     longDescription: "The Funky Republic Fi3000 features adjustable airflow and Type-C fast charging. 3000 puffs of smooth consistent flavour.",
     badge: "NEW",
@@ -327,7 +351,9 @@ export const products: Product[] = [
     badge: "BEGINNER PICK",
     gradient: "linear-gradient(135deg, #ec4899 0%, #f43f5e 100%)",
     image: "/img-compressed/elfbar-600.jpg",
-    flavours: ["Pink Grapefruit", "Watermelon", "Blueberry", "Strawberry Ice", "Mango", "Peach Ice", "Grape"],
+    flavours: [
+      { name: "Pink Grapefruit", color: "#6b7280" }, { name: "Watermelon", color: "#6b7280" }, { name: "Blueberry", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }, { name: "Mango", color: "#6b7280" }, { name: "Peach Ice", color: "#6b7280" }, { name: "Grape", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "Disposable",
@@ -352,7 +378,9 @@ export const products: Product[] = [
     badge: "NEW ARRIVAL",
     gradient: "linear-gradient(135deg, #312e81 0%, #7c3aed 100%)",
     image: "/img-compressed/elfbar-moonnight.png",
-    flavours: ["Full Moon Coffee", "Watermelon Ice", "Blueberry Ice", "Mango Ice", "Grape Ice", "Strawberry Kiwi", "Peach Ice"],
+    flavours: [
+      { name: "Full Moon Coffee", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Peach Ice", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -375,7 +403,9 @@ export const products: Product[] = [
     badge: "FAST SELLING",
     gradient: "linear-gradient(135deg, #a855f7 0%, #6366f1 100%)",
     image: "/img-compressed/raya-d3.jpg",
-    flavours: ["Watermelon Ice", "Blueberry Raspberry", "Peach Mango Watermelon", "Strawberry Ice", "Kiwi Passion Fruit", "Grape Ice", "Lemon Mint"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Raspberry", color: "#6b7280" }, { name: "Peach Mango Watermelon", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }, { name: "Kiwi Passion Fruit", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Lemon Mint", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -398,7 +428,9 @@ export const products: Product[] = [
     badge: "ONLY FEW LEFT",
     gradient: "linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)",
     image: "/img-compressed/ice-king.jpg",
-    flavours: ["Watermelon Ice", "Blueberry Ice", "Strawberry Ice", "Mango Ice", "Grape Ice", "Lychee Ice"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Strawberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -421,7 +453,9 @@ export const products: Product[] = [
     badge: "NEW ARRIVAL",
     gradient: "linear-gradient(135deg, #6366f1 0%, #ec4899 100%)",
     image: "/img-compressed/elfbar-trio.png",
-    flavours: ["Blueberry Ice", "Strawberry Kiwi", "Mango Ice", "Watermelon Ice", "Grape Ice", "Peach Ice"],
+    flavours: [
+      { name: "Blueberry Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Peach Ice", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "Vape",
     subCategory: "High Puff",
@@ -446,7 +480,9 @@ export const products: Product[] = [
     badge: "REFILL LIQUID",
     gradient: "linear-gradient(135deg, #d97706 0%, #92400e 100%)",
     image: "/img-compressed/elfliq-nic-salt.png",
-    flavours: ["Taro Ice Cream", "Watermelon Ice", "Blueberry Ice", "Strawberry Kiwi", "Mango Ice", "Lemon Mint"],
+    flavours: [
+      { name: "Taro Ice Cream", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Lemon Mint", color: "#6b7280" }
+    ],
     brand: "Elfbar",
     category: "E-Liquid",
     subCategory: "Refill",
@@ -471,7 +507,9 @@ export const products: Product[] = [
     badge: "FAST SELLING",
     gradient: "linear-gradient(135deg, #7dd3fc 0%, #6366f1 100%)",
     image: "/img-compressed/iget-astro.png",
-    flavours: ["Blueberry Watermelon", "Watermelon Ice", "Mango Ice", "Strawberry Kiwi", "Peach Ice", "Grape Ice", "Lemon Mint", "Passion Fruit", "Lychee Ice", "Cool Mint"],
+    flavours: [
+      { name: "Blueberry Watermelon", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Peach Ice", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Lemon Mint", color: "#6b7280" }, { name: "Passion Fruit", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }, { name: "Cool Mint", color: "#6b7280" }
+    ],
     brand: "IGET",
     category: "Vape",
     subCategory: "High Puff",
@@ -496,7 +534,9 @@ export const products: Product[] = [
     badge: "GOOD VALUE",
     gradient: "linear-gradient(135deg, #ef4444 0%, #dc2626 100%)",
     image: "/img-compressed/yuoto-beyonder.png",
-    flavours: ["Watermelon Ice", "Blueberry Ice", "Mango Ice", "Strawberry Kiwi", "Grape Ice", "Peach Ice"],
+    flavours: [
+      { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Peach Ice", color: "#6b7280" }
+    ],
     brand: "Yuoto",
     category: "Vape",
     subCategory: "High Puff",
@@ -521,7 +561,9 @@ export const products: Product[] = [
     badge: "NEW",
     gradient: "linear-gradient(135deg, #22c55e 0%, #16a34a 100%)",
     image: "/img-compressed/yuoto-thanos.png",
-    flavours: ["Mint Ice", "Watermelon Ice", "Blueberry Ice", "Mango Ice", "Grape Ice"],
+    flavours: [
+      { name: "Mint Ice", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }
+    ],
     brand: "Yuoto",
     category: "Vape",
     subCategory: "Mid Range",
@@ -545,7 +587,9 @@ export const products: Product[] = [
     badge: "NEW ARRIVAL",
     gradient: "linear-gradient(135deg, #ec4899 0%, #f97316 100%)",
     image: "/img-compressed/pod-salt-disposable.png",
-    flavours: ["Mixed Berry", "Mango Ice", "Strawberry Kiwi", "Watermelon Ice", "Blueberry Ice", "Peach Mango", "Grape Ice"],
+    flavours: [
+      { name: "Mixed Berry", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Peach Mango", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }
+    ],
     brand: "Pod Salt",
     category: "Vape",
     subCategory: "High Puff",
@@ -568,7 +612,9 @@ export const products: Product[] = [
     badge: "REFILL LIQUID",
     gradient: "linear-gradient(135deg, #84cc16 0%, #ca8a04 100%)",
     image: "/img-compressed/pod-salt-core.png",
-    flavours: ["Lemon & Lime Ice", "Mixed Berry", "Mango Ice", "Strawberry Kiwi", "Watermelon", "Blueberry"],
+    flavours: [
+      { name: "Lemon & Lime Ice", color: "#6b7280" }, { name: "Mixed Berry", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Watermelon", color: "#6b7280" }, { name: "Blueberry", color: "#6b7280" }
+    ],
     brand: "Pod Salt",
     category: "E-Liquid",
     subCategory: "Refill",
@@ -593,7 +639,9 @@ export const products: Product[] = [
     badge: "SMOKE-FREE",
     gradient: "linear-gradient(135deg, #06b6d4 0%, #0ea5e9 100%)",
     image: "/img-compressed/zyn-velo.png",
-    flavours: ["Cool Mint"],
+    flavours: [
+      { name: "Cool Mint", color: "#6b7280" }
+    ],
     brand: "ZYN",
     category: "Nicotine Pouches",
     subCategory: "Pouches",
@@ -616,7 +664,9 @@ export const products: Product[] = [
     badge: "SMOKE-FREE",
     gradient: "linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)",
     image: "/img-compressed/velo-freezing-peppermint.png",
-    flavours: ["Freezing Peppermint"],
+    flavours: [
+      { name: "Freezing Peppermint", color: "#6b7280" }
+    ],
     brand: "Velo",
     category: "Nicotine Pouches",
     subCategory: "Pouches",
@@ -641,7 +691,9 @@ export const products: Product[] = [
     badge: "TOBACCO",
     gradient: "linear-gradient(135deg, #ca8a04 0%, #78350f 100%)",
     image: "/img-compressed/amber-leaf.png",
-    flavours: ["Original Blend"],
+    flavours: [
+      { name: "Original Blend", color: "#6b7280" }
+    ],
     brand: "Amber Leaf",
     category: "Tobacco",
     subCategory: "Rolling Tobacco",
@@ -664,7 +716,9 @@ export const products: Product[] = [
     badge: "TOBACCO",
     gradient: "linear-gradient(135deg, #3b82f6 0%, #1e40af 100%)",
     image: "/img-compressed/drum-blue.png",
-    flavours: ["Bright Blue"],
+    flavours: [
+      { name: "Bright Blue", color: "#6b7280" }
+    ],
     brand: "Drum",
     category: "Tobacco",
     subCategory: "Rolling Tobacco",
@@ -687,7 +741,9 @@ export const products: Product[] = [
     badge: "TOBACCO",
     gradient: "linear-gradient(135deg, #16a34a 0%, #ca8a04 100%)",
     image: "/img-compressed/golden-virginia.png",
-    flavours: ["The Original"],
+    flavours: [
+      { name: "The Original", color: "#6b7280" }
+    ],
     brand: "Golden Virginia",
     category: "Tobacco",
     subCategory: "Rolling Tobacco",
@@ -710,7 +766,9 @@ export const products: Product[] = [
     badge: "TOBACCO",
     gradient: "linear-gradient(135deg, #0ea5e9 0%, #dc2626 100%)",
     image: "/img-compressed/american-spirit.png",
-    flavours: ["Natural Blend"],
+    flavours: [
+      { name: "Natural Blend", color: "#6b7280" }
+    ],
     brand: "American Spirit",
     category: "Tobacco",
     subCategory: "Rolling Tobacco",
@@ -735,7 +793,9 @@ export const products: Product[] = [
     badge: "NEW ARRIVAL",
     gradient: "linear-gradient(135deg, #06b6d4 0%, #6366f1 100%)",
     image: "/img-compressed/lost-mary-mt35000.png",
-    flavours: ["Blueberry Ice", "Watermelon Ice", "Mango Ice", "Strawberry Kiwi", "Grape Ice", "Peach Ice", "Lychee Ice"],
+    flavours: [
+      { name: "Blueberry Ice", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }, { name: "Peach Ice", color: "#6b7280" }, { name: "Lychee Ice", color: "#6b7280" }
+    ],
     brand: "Lost Mary",
     category: "Vape",
     subCategory: "High Puff",
@@ -758,7 +818,9 @@ export const products: Product[] = [
     badge: "FAST SELLING",
     gradient: "linear-gradient(135deg, #ef4444 0%, #a855f7 100%)",
     image: "/img-compressed/lost-mary-mo10000.png",
-    flavours: ["Strawberry Grapefruit", "Blueberry Ice", "Watermelon Ice", "Mango Ice", "Strawberry Kiwi", "Grape Ice"],
+    flavours: [
+      { name: "Strawberry Grapefruit", color: "#6b7280" }, { name: "Blueberry Ice", color: "#6b7280" }, { name: "Watermelon Ice", color: "#6b7280" }, { name: "Mango Ice", color: "#6b7280" }, { name: "Strawberry Kiwi", color: "#6b7280" }, { name: "Grape Ice", color: "#6b7280" }
+    ],
     brand: "Lost Mary",
     category: "Vape",
     subCategory: "High Puff",
@@ -831,7 +893,9 @@ export const products: Product[] = [
     badge: "POD DEVICE",
     gradient: "linear-gradient(135deg, #1d4ed8 0%, #06b6d4 100%)",
     image: "/img-compressed/caliburn-koko.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "KOKO Series",
@@ -854,7 +918,9 @@ export const products: Product[] = [
     badge: "POD DEVICE",
     gradient: "linear-gradient(135deg, #374151 0%, #b45309 100%)",
     image: "/img-compressed/caliburn-g3-lite.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "G3 Series",
@@ -877,7 +943,9 @@ export const products: Product[] = [
     badge: "POD DEVICE",
     gradient: "linear-gradient(135deg, #06b6d4 0%, #10b981 100%)",
     image: "/img-compressed/caliburn-g3-lite-koko.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "KOKO Series",
@@ -900,7 +968,9 @@ export const products: Product[] = [
     badge: "POD DEVICE",
     gradient: "linear-gradient(135deg, #ca8a04 0%, #1f2937 100%)",
     image: "/img-compressed/caliburn-g3-pro-koko.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "KOKO Series",
@@ -923,7 +993,9 @@ export const products: Product[] = [
     badge: "FLAGSHIP",
     gradient: "linear-gradient(135deg, #d1d5db 0%, #6b7280 100%)",
     image: "/img-compressed/caliburn-g4.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "G4 Series",
@@ -946,7 +1018,9 @@ export const products: Product[] = [
     badge: "POD DEVICE",
     gradient: "linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%)",
     image: "/img-compressed/caliburn-g4-mini.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "G4 Series",
@@ -969,7 +1043,9 @@ export const products: Product[] = [
     badge: "FLAGSHIP",
     gradient: "linear-gradient(135deg, #c0c0c0 0%, #374151 100%)",
     image: "/img-compressed/caliburn-g4-pro.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "G4 Series",
@@ -992,7 +1068,9 @@ export const products: Product[] = [
     badge: "TOP OF LINE",
     gradient: "linear-gradient(135deg, #d4af37 0%, #374151 100%)",
     image: "/img-compressed/caliburn-g4-pro-koko.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "KOKO Series",
@@ -1015,7 +1093,9 @@ export const products: Product[] = [
     badge: "LATEST GEN",
     gradient: "linear-gradient(135deg, #84cc16 0%, #f97316 100%)",
     image: "/img-compressed/caliburn-g5-lite.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "G5 Series",
@@ -1038,7 +1118,9 @@ export const products: Product[] = [
     badge: "SPECIAL EDITION",
     gradient: "linear-gradient(135deg, #f97316 0%, #b45309 100%)",
     image: "/img-compressed/caliburn-g5-lite-se.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "G5 Series",
@@ -1061,7 +1143,9 @@ export const products: Product[] = [
     badge: "LATEST KOKO",
     gradient: "linear-gradient(135deg, #2dd4bf 0%, #0ea5e9 100%)",
     image: "/img-compressed/caliburn-g5-lite-koko.png",
-    flavours: ["Use with any Nic Salt E-Liquid"],
+    flavours: [
+      { name: "Use with any Nic Salt E-Liquid", color: "#6b7280" }
+    ],
     brand: "Caliburn",
     category: "Pod Device",
     subCategory: "KOKO Series",
