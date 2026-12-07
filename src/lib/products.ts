@@ -53,7 +53,7 @@ export const products: Product[] = [
     metaDescription: "Buy Elfbar Raya SOBO in Bangalore. 40,000 puffs, interactive display, 5-day battery. Most advanced Elfbar in Bangalore. ₹2,849.",
     nicotine: "20mg Nicotine Salt",
     inStock: true,
-  },,
+  },
   {
     name: "Elfbar D3 Pro",
     slug: "elfbar-d3-pro",
@@ -78,7 +78,7 @@ export const products: Product[] = [
     metaDescription: "Buy Elfbar D3 Pro in Bangalore. 30,000 puffs, turbo mode, adjustable airflow. Premium vape with 45-min delivery. ₹2,799.",
     nicotine: "20mg Nicotine Salt",
     inStock: true,
-  },,
+  },
 
   {
     slug: "nasty-bolt-wtf-50k",
