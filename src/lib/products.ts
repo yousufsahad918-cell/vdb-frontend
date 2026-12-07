@@ -18,11 +18,11 @@ export interface Product {
   gradient?: string;
   image: string;
   flavours: { name: string; color: string }[];
-  excerpt: string;
+  excerpt?: string;
   longDescription: string;
   metaTitle: string;
   metaDescription: string;
-  specs: Record<string, string>;
+  specs?: Record<string, string>;
   inStock: boolean;
   subCategory?: string;
   [key: string]: any; // Allows dynamic properties like rating, reviews, etc.
